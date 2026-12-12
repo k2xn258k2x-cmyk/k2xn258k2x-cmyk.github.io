@@ -1,5 +1,5 @@
 ---
-title: "VaultBook vs Notesnook (2026): Open Source vs Zero Network - Which Is More Private?"
+title: "VaultBook vs Notesnook: Open Source vs Zero Network - Which Is More Private?"
 description: "Notesnook made a principled bet on open source and end-to-end encryption as the foundation for private note-taking. VaultBook made a different bet - that zero network requests and local-first architecture eliminate the threat model entirely. Here is how the two approaches compare across privacy, features, and daily use."
 date: 2026-05-15 17:00:00 -0600
 cover: /assets/img/feature-screenshot-placeholder.svg

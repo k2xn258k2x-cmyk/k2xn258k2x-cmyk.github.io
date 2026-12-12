@@ -1,5 +1,5 @@
 ---
-title: "HIPAA Compliance for Note-Taking: The Complete 2026 Guide"
+title: "HIPAA Compliance for Note-Taking: The Complete Guide"
 description: "Healthcare professionals take notes every day that contain protected health information. Whether those notes are HIPAA-compliant depends not on how carefully they are written but on where they are stored, who can access them, and whether the tool holding them meets specific regulatory requirements. This guide covers everything you need to know."
 date: 2026-04-24 17:00:00 -0600
 cover: /assets/img/feature-screenshot-placeholder.svg

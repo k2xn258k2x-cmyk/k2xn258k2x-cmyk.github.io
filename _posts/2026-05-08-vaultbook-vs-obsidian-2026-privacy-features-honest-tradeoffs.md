@@ -1,5 +1,5 @@
 ---
-title: "VaultBook vs Obsidian (2026): Privacy, Features, and the Honest Trade-Offs"
+title: "VaultBook vs Obsidian: Privacy, Features, and the Honest Trade-Offs"
 description: "Obsidian earned its reputation as the gold standard for local-first, privacy-respecting note-taking. VaultBook was built to go further - deeper intelligence, richer formatting, built-in tools, and stronger encryption, all in a single file you can carry anywhere. Here is the full comparison."
 date: 2026-05-08 17:00:00 -0600
 cover: /assets/img/feature-screenshot-placeholder.svg

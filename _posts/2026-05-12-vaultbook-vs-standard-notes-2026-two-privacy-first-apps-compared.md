@@ -1,5 +1,5 @@
 ---
-title: "VaultBook vs Standard Notes (2026): Two Privacy-First Apps Compared"
+title: "VaultBook vs Standard Notes: Two Privacy-First Apps Compared"
 description: "Standard Notes built its reputation on end-to-end encryption and radical simplicity. VaultBook was built to show that privacy and power are not a trade-off. Here is the full comparison across encryption, features, search, intelligence, and daily use."
 date: 2026-05-12 17:00:00 -0600
 cover: /assets/img/feature-screenshot-placeholder.svg

@@ -1,5 +1,5 @@
 ---
-title: "The Best Offline Note-Taking Apps in 2026: An Honest Ranking"
+title: "The Best Offline Note-Taking Apps: An Honest Ranking"
 description: "Most note-taking app rankings are written by people who have never seriously stress-tested the privacy claims or the feature depth of the apps they recommend. This one is different. Here is an honest, criteria-driven ranking of the best offline note-taking apps available in 2026 - with full explanations for every position."
 date: 2026-05-29 17:00:00 -0600
 cover: /assets/img/feature-screenshot-placeholder.svg

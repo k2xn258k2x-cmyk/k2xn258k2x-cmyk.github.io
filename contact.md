@@ -337,7 +337,7 @@ permalink: /contact/
       <h3>Send us a message</h3>
       <p class="lede">Tell us a bit about what you are working on and we will point you to the right person.</p>
       <form class="ct-form" id="ctForm" action="https://api.web3forms.com/submit" method="POST">
-        <input type="hidden" name="access_key" value="9cb6841a-a3a8-47d1-9598-672b68ab314c">
+        <input type="hidden" name="access_key" value="4fc35c97-23a9-41d5-b284-bdf0cb1a0c65">
         <input type="hidden" name="subject" value="New message from VaultBook contact page">
         <input type="hidden" name="from_name" value="VaultBook Contact Form">
         <div class="ct-row">

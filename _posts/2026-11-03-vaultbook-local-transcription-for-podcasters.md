@@ -8,6 +8,8 @@ ref: vaultbook-local-transcription-for-podcasters
 ---
 Maya has two archives, and only one of them is allowed to leave her laptop.
 
+<a class="btn btn-primary" href="https://vaultbook.net/download/" target="_blank" rel="noopener" style="color:#fff;text-decoration:none">Download VaultBook — try Plus or Pro for 30 days</a> <a class="btn btn-ghost" href="https://vaultbook.net/contact/" target="_blank" rel="noopener" style="color:#111;text-decoration:none">Contact Us</a>
+
 The first archive is the podcast. Three seasons of episodes, some published, some still sitting in folders waiting for a final edit, a better intro, or simply a free weekend. There are raw interviews that ran long, solo recordings she cut down, bonus conversations she never released, and the outtakes she keeps because a line that did not fit one episode sometimes becomes the cold open for another. That archive is messy in the ordinary way creative work is messy: files named by date, files named by guest, files named "final" that are not final at all.
 
 The second archive is more careful, and it has to be. On weekends Maya volunteers with a community oral-history project. She sits in kitchens and community rooms and records older narrators talking for two, sometimes three hours at a time — about work, about migration, about neighbourhoods that no longer exist in the form they describe, about family members who appear in a story for thirty seconds and change everything that follows. Some narrators switch between English and Spanish mid-sentence, not as a performance, but because that is how the memory arrives. A phrase starts in one language and finishes in the other. A place name, a prayer, a joke, a term of endearment — each lands in whichever language it was first learned in.

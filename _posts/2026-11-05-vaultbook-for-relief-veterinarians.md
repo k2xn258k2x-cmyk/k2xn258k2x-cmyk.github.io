@@ -7,6 +7,8 @@ cover: /assets/img/feature-screenshot-placeholder.svg
 
 The light in the car park has been on for twenty minutes, and Dr. Amara Osei has not yet turned the key.
 
+<a class="btn btn-primary" href="https://vaultbook.net/download/" target="_blank" rel="noopener" style="color:#fff;text-decoration:none">Download VaultBook — try Plus or Pro for 30 days</a> <a class="btn btn-ghost" href="https://vaultbook.net/contact/" target="_blank" rel="noopener" style="color:#111;text-decoration:none">Contact Us</a>
+
 She is sitting in the driver's seat with the engine off, her laptop balanced against the steering wheel, her phone face-down on the passenger seat so she will not look at it, and a paper list — actual paper, torn from the back of a drug order pad — folded in her scrub pocket. On the list, in her own shorthand, are six things she does not want to lose before tomorrow.
 
 They are not patient records. The patient records are finished, or nearly finished, inside the clinic behind her, in that clinic's own system, under that clinic's own logins, where they belong. She signed the last medical record she could sign before the locking window, she handed two still-open notes to the medical director with a clear note about what was pending, and she left the controlled-substance log reconciled to the point the clinic's protocol requires. If anyone at that clinic opens those charts tomorrow, they will see a complete, defensible record of the day's work. That part of the job is done properly, in the place it has to be done.

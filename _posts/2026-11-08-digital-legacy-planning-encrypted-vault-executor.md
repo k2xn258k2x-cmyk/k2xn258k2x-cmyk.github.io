@@ -6,6 +6,7 @@ cover: /assets/img/feature-screenshot-placeholder.svg
 ---
 
 She knew the password. That was the part she kept returning to, in the small hours, in a flat in another country with her father's laptop open on the kitchen table and a mug gone cold beside it. She knew the password because he had told her, years earlier, in the practical tone he used for boiler instructions and insurance renewals. He had written it down once, too, on a card in a desk drawer, and she had photographed that card before she moved abroad so she would have it if he ever forgot. When the call came, and then the flight she could not get, and then the quiet administrative weather that follows a death — the forms, the registrar, the undertaker asking gentle questions she had to answer from memory — she assumed that at least this part would be simple. She would sign in, she would find the household accounts, she would locate the photographs, she would do the competent, loving work of closing a life down in order.
+<a class="btn btn-primary" href="https://vaultbook.net/download/" target="_blank" rel="noopener" style="color:#fff;text-decoration:none">Download VaultBook — try Plus or Pro for 30 days</a> <a class="btn btn-ghost" href="https://vaultbook.net/contact/" target="_blank" rel="noopener" style="color:#111;text-decoration:none">Contact Us</a>
 
 The sign-in screen accepted the password. Then it asked for something else.
 

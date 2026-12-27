@@ -9,6 +9,8 @@ ref: migrating-from-logseq-to-vaultbook
 
 Elena Marsh did not decide to leave Logseq because of a feature comparison chart. She decided on a Tuesday morning, standing in her kitchen with a phone in one hand and a client deadline in the other, watching a small sync indicator refuse to move.
 
+<a class="btn btn-primary" href="https://vaultbook.net/download/" target="_blank" rel="noopener" style="color:#fff;text-decoration:none">Download VaultBook — try Plus or Pro for 30 days</a> <a class="btn btn-ghost" href="https://vaultbook.net/contact/" target="_blank" rel="noopener" style="color:#111;text-decoration:none">Contact Us</a>
+
 The night before, she had worked late. Elena is a freelance research analyst and writer. Companies hire her to make sense of messy subjects — a market they do not understand yet, a competitor they have underestimated, a pile of interviews, reports, and half-remembered decisions that needs to become a document someone can actually act on. For four years, almost all of that work has lived in one place: her Logseq graph.
 
 Her daily journal was where each morning started. Her client research pages held the interview notes, the source summaries, and the slow accumulation of understanding that turned into paid work. Her reading notes held the books and papers she returned to again and again. Project pages held tasks, drafts in outline form, and the small, unglamorous blocks of text that never make it into a final report but explain why the final report says what it says. Altogether, the graph had grown to roughly 3,800 pages.
